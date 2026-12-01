@@ -1,1 +1,11 @@
-# muse-skills-catalog
+# Muse 技能目录
+
+本仓库登记已安装到 Muse 技能库的 GitHub 技能，按用途分类整理。每条记录包含 fork 链接、上游原仓库链接与一句话用途；fork 保留原项目来源与许可证。
+
+## ★ 我的收藏
+
+（暂无收藏技能）
+
+## 社媒
+
+- **brightbean-studio** — [Fork](https://github.com/1696063991-cmd/brightbean-studio) · [上游原仓库](https://github.com/brightbeanxyz/brightbean-studio) — 开源自托管社媒管理平台，可统一排期、发布与监测多平台内容。原版同步。
