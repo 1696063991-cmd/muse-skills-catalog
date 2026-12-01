@@ -20,3 +20,7 @@
 ## 数据
 
 - **public-apis** — Fork: https://github.com/1696063991-cmd/public-apis ；上游: https://github.com/public-apis/public-apis ；用途：免费公开 API 的精选清单，可按分类查找可直接接入的公共接口。状态：原版同步。
+
+## 网站
+
+- **marketingskills** — [Fork](https://github.com/1696063991-cmd/marketingskills) · [上游原仓库](https://github.com/coreyhaines31/marketingskills) · 面向 AI 智能体的营销技能集合（转化优化、文案、SEO、数据分析与增长工程），原版同步。
