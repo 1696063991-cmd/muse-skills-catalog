@@ -3,11 +3,16 @@
 本仓库登记已安装到 Muse 技能库的 GitHub 技能，按用途分类整理。每条记录包含 fork 链接、上游原仓库链接与一句话用途；fork 保留原项目来源与许可证。
 
 ## ★ 我的收藏
-- ★ yt-dlp — Fork: https://github.com/1696063991-cmd/yt-dlp ；上游: https://github.com/yt-dlp/yt-dlp ；用途: 从视频网站下载音视频的命令行工具。（原版同步）
+- ★ yt-dlp — Fork: https://github.com/1696063991-cmd/yt-dlp ；上游: https://github.com/yt-dlp/yt-dlp ；用途：从视频网站下载音视频的命令行工具。（原版同步）
+- **firecrawl** ★收藏 — 将网页抓取并转换为干净的 Markdown，供 AI Agent 使用（支持 scrape/crawl/map 与 MCP 接入）。Fork：https://github.com/1696063991-cmd/firecrawl ｜ 上游：https://github.com/firecrawl/firecrawl ｜ 原版同步
 
 ## 社媒
 
 - **brightbean-studio** — [Fork](https://github.com/1696063991-cmd/brightbean-studio) · [上游原仓库](https://github.com/brightbeanxyz/brightbean-studio) — 开源自托管社媒管理平台，可统一排期、发布与监测多平台内容。原版同步。
 
 ## 内容
-- ★ yt-dlp — Fork: https://github.com/1696063991-cmd/yt-dlp ；上游: https://github.com/yt-dlp/yt-dlp ；用途: 从视频网站下载音视频的命令行工具。（原版同步）
+- ★ yt-dlp — Fork: https://github.com/1696063991-cmd/yt-dlp ；上游: https://github.com/yt-dlp/yt-dlp ；用途：从视频网站下载音视频的命令行工具。（原版同步）
+
+## AI技能 · Agent
+
+- **firecrawl** ★收藏 — 将网页抓取并转换为干净的 Markdown，供 AI Agent 使用（支持 scrape/crawl/map 与 MCP 接入）。Fork：https://github.com/1696063991-cmd/firecrawl ｜ 上游：https://github.com/firecrawl/firecrawl ｜ 原版同步
