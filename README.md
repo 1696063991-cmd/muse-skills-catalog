@@ -16,3 +16,7 @@
 ## AI技能 · Agent
 
 - **firecrawl** ★收藏 — 将网页抓取并转换为干净的 Markdown，供 AI Agent 使用（支持 scrape/crawl/map 与 MCP 接入）。Fork：https://github.com/1696063991-cmd/firecrawl ｜ 上游：https://github.com/firecrawl/firecrawl ｜ 原版同步
+
+## 数据
+
+- **public-apis** — Fork: https://github.com/1696063991-cmd/public-apis ；上游: https://github.com/public-apis/public-apis ；用途：免费公开 API 的精选清单，可按分类查找可直接接入的公共接口。状态：原版同步。
