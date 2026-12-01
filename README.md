@@ -24,3 +24,5 @@
 ## 网站
 
 - **marketingskills** — [Fork](https://github.com/1696063991-cmd/marketingskills) · [上游原仓库](https://github.com/coreyhaines31/marketingskills) · 面向 AI 智能体的营销技能集合（转化优化、文案、SEO、数据分析与增长工程），原版同步。
+
+- **SuperTinyIcons** — fork：https://github.com/1696063991-cmd/SuperTinyIcons ；上游：https://github.com/edent/SuperTinyIcons ；用途：提供体积小于 1KB 的极简 SVG 图标，用于网站页脚、社媒链接等场景的轻量图标；同步状态：原版同步。
